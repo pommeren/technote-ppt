@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import SlideLayout from "../SlideLayout";
 
 const villes = [
-  { ville: "Nantes", vol: "70/mois", kd: "KD 0", pos: "Absent", color: "#FF3366", note: "Quick win absolu" },
+  { ville: "Nantes", vol: "70/mois", kd: "KD 0", pos: "Absent", color: "#FF3366", note: "" },
   { ville: "Lyon", vol: "50/mois", kd: "KD 26", pos: "P89", color: "#FF3366" },
   { ville: "Bordeaux", vol: "40/mois", kd: "KD 19", pos: "P42", color: "#FF3366" },
   { ville: "Paris", vol: "30/mois", kd: "KD 16", pos: "P48", color: "#FF3366", aberration: "→ /blog/refroidir-data-center" },
