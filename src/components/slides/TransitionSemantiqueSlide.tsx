@@ -41,7 +41,7 @@ export default function TransitionSemantiqueSlide() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.6 }}
-          className="text-[24px] mt-8 text-center max-w-[1000px] leading-relaxed"
+          className="text-[28px] mt-8 text-center max-w-[1000px] leading-relaxed"
         >
           Covalba est déjà positionné sur le marché cool roof. J'ai audité un panier de mots-clés au cœur de votre cible : les utilisateurs qui cherchent directement de la peinture réfléchissante ou une solution cool roof.
         </motion.p>

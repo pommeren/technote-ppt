@@ -29,11 +29,11 @@ export default function VolumesSlide() {
               transition={{ delay: 0.2 + i * 0.15 }}
             >
               <div className="flex justify-between mb-2">
-                <span className="text-[24px] font-bold">
+                <span className="text-[28px] font-bold">
                   {b.label}{" "}
-                  <span className="text-[hsl(220,9%,46%)] font-normal text-[20px]">({b.sub})</span>
+                  <span className="text-[hsl(220,9%,46%)] font-normal text-[24px]">({b.sub})</span>
                 </span>
-                <span className="text-[22px] font-medium">{b.volume}</span>
+                <span className="text-[26px] font-medium">{b.volume}</span>
               </div>
               <div className="h-[40px] bg-[hsl(220,14%,93%)] rounded-full overflow-hidden">
                 <motion.div
@@ -44,7 +44,7 @@ export default function VolumesSlide() {
                   style={{ background: b.color }}
                 />
               </div>
-              <p className="text-[hsl(220,9%,46%)] text-[18px] mt-1">{b.qualifier}</p>
+              <p className="text-[hsl(220,9%,46%)] text-[22px] mt-1">{b.qualifier}</p>
             </motion.div>
           ))}
         </div>
@@ -55,8 +55,8 @@ export default function VolumesSlide() {
           transition={{ delay: 1 }}
           className="bg-[hsl(48,100%,96%)] border-l-[6px] border-[hsl(51,100%,50%)] rounded-[16px] p-8"
         >
-          <p className="text-[22px]">
-            💡 Même <strong>600 recherches/mois</strong> B2B restent très rentables vu le panier moyen d'un chantier cool roof <strong>(15 000 – 80 000€)</strong>.
+         <p className="text-[26px]">
+            Même <strong>600 recherches/mois</strong> B2B restent très rentables vu le panier moyen d'un chantier cool roof <strong>(15 000 – 80 000€)</strong>.
           </p>
         </motion.div>
       </div>

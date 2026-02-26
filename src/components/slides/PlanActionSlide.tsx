@@ -94,13 +94,13 @@ export default function PlanActionSlide() {
             {tabs[active].groups.map((g) => (
               <div key={g.priority} className="mb-8 last:mb-0">
                 {g.priority && (
-                  <p className="text-[hsl(240,4%,65%)] text-[16px] uppercase tracking-[4px] font-bold mb-4">{g.priority}</p>
+                  <p className="text-[hsl(240,4%,65%)] text-[20px] uppercase tracking-[4px] font-bold mb-4">{g.priority}</p>
                 )}
                 <div className="space-y-3">
                   {g.items.map((item, j) => (
                     <div key={j} className="flex items-start gap-4">
                       <span className="w-[22px] h-[22px] rounded-[6px] border-[3px] border-[hsl(51,100%,50%)] mt-0.5 shrink-0" />
-                      <span className="text-[22px] leading-relaxed">{item}</span>
+                      <span className="text-[26px] leading-relaxed">{item}</span>
                     </div>
                   ))}
                 </div>

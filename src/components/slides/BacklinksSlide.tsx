@@ -23,7 +23,7 @@ export default function BacklinksSlide() {
           </motion.h2>
 
           <div className="bg-[hsl(0,0%,9%)] rounded-[16px] border border-[hsl(0,0%,16%)] overflow-hidden">
-            <div className="grid grid-cols-5 text-[15px] font-bold text-[hsl(240,4%,65%)] px-5 py-3 border-b border-[hsl(0,0%,16%)]">
+            <div className="grid grid-cols-5 text-[18px] font-bold text-[hsl(240,4%,65%)] px-5 py-3 border-b border-[hsl(0,0%,16%)]">
               <span></span>{data.map(d => <span key={d.name} className="text-right">{d.name}</span>)}
             </div>
             {[
@@ -38,9 +38,9 @@ export default function BacklinksSlide() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.2 + i * 0.1 }}
-                className="grid grid-cols-5 text-[18px] px-5 py-3 border-b border-[hsl(0,0%,12%)] last:border-0"
+                className="grid grid-cols-5 text-[22px] px-5 py-3 border-b border-[hsl(0,0%,12%)] last:border-0"
               >
-                <span className="text-[hsl(240,4%,65%)] text-[15px]">{row.label}</span>
+                <span className="text-[hsl(240,4%,65%)] text-[18px]">{row.label}</span>
                 {data.map(d => (
                   <span key={d.name} className="text-right font-medium">{(d as any)[row.key]}</span>
                 ))}
@@ -54,7 +54,7 @@ export default function BacklinksSlide() {
           <div className="space-y-5 mb-12">
             {data.map((d, i) => (
               <div key={d.name}>
-                <div className="flex justify-between text-[16px] mb-1">
+                <div className="flex justify-between text-[20px] mb-1">
                   <span className="font-bold">{d.name}</span>
                   <span className="text-[hsl(240,4%,65%)]">{d.total}</span>
                 </div>
@@ -75,7 +75,7 @@ export default function BacklinksSlide() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 1.5 }}
-            className="text-[hsl(240,4%,65%)] text-[22px] leading-relaxed"
+            className="text-[hsl(240,4%,65%)] text-[26px] leading-relaxed"
           >
             CoolRoof France a un profil <strong className="text-white">6x supérieur</strong> en volume. Ce n'est pas un fossé, c'est un{" "}
             <span className="paf-accent font-black">canyon</span>.

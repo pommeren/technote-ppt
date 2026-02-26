@@ -30,15 +30,15 @@ export default function DiagnosticSlide() {
               className="flex items-stretch gap-6"
             >
               <div className="flex-1 bg-[hsl(345,30%,10%)] border-l-[6px] border-[#FF3366] rounded-[16px] p-7">
-                <p className="text-[#FF3366] text-[16px] font-black mb-2 uppercase tracking-wider">Problème</p>
-                <p className="text-[24px] font-bold leading-snug">{r.problem}</p>
+               <p className="text-[#FF3366] text-[20px] font-black mb-2 uppercase tracking-wider">Problème</p>
+                <p className="text-[28px] font-bold leading-snug">{r.problem}</p>
               </div>
               <div className="flex items-center">
                 <span className="text-[hsl(51,100%,50%)] text-[40px] font-black">→</span>
               </div>
               <div className="flex-1 bg-[hsl(142,30%,10%)] border-l-[6px] border-[#22C55E] rounded-[16px] p-7">
-                <p className="text-[#22C55E] text-[16px] font-black mb-2 uppercase tracking-wider">Solution</p>
-                <p className="text-[24px] font-bold leading-snug">{r.solution}</p>
+                <p className="text-[#22C55E] text-[20px] font-black mb-2 uppercase tracking-wider">Solution</p>
+                <p className="text-[28px] font-bold leading-snug">{r.solution}</p>
               </div>
             </motion.div>
           ))}

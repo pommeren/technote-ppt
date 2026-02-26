@@ -73,8 +73,8 @@ export default function PiliersSlide() {
                 </span>
               </div>
               <h3 className="text-[36px] font-black mb-4">{p.title}</h3>
-              <p className="text-[hsl(240,4%,65%)] text-[20px] leading-relaxed mb-4">{p.summary}</p>
-              <p className="text-white/80 text-[18px] leading-relaxed border-t border-[hsl(0,0%,16%)] pt-4">{p.detail}</p>
+              <p className="text-[hsl(240,4%,65%)] text-[24px] leading-relaxed mb-4">{p.summary}</p>
+              <p className="text-white/80 text-[22px] leading-relaxed border-t border-[hsl(0,0%,16%)] pt-4">{p.detail}</p>
             </motion.div>
           ))}
         </div>

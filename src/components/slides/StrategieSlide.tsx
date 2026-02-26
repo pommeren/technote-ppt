@@ -68,10 +68,10 @@ export default function StrategieSlide() {
                   <h4 className="text-[24px] font-black mb-4">{s.label}</h4>
                   <ul className="space-y-2 mb-4">
                     {s.items.map((item) => (
-                      <li key={item} className="text-[20px] text-[hsl(220,9%,46%)]">• {item}</li>
+                      <li key={item} className="text-[24px] text-[hsl(220,9%,46%)]">• {item}</li>
                     ))}
                   </ul>
-                  <p className="text-[18px] font-bold text-[hsl(51,100%,40%)]">→ {s.effect}</p>
+                  <p className="text-[22px] font-bold text-[hsl(51,100%,40%)]">→ {s.effect}</p>
                 </div>
               </motion.div>
             ))}

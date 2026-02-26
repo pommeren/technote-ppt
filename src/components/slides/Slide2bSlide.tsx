@@ -39,7 +39,7 @@ export default function Slide2bSlide() {
                 transition={{ delay: 1.0 + i * 0.2, duration: 0.4 }}
                 className="flex flex-col items-center gap-4"
               >
-                <span className="text-[32px] font-medium text-[hsl(240,4%,75%)]">
+                <span className="text-[36px] font-medium text-[hsl(240,4%,75%)]">
                   {p.word}
                 </span>
                 <motion.div
@@ -53,7 +53,7 @@ export default function Slide2bSlide() {
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ delay: 2.0 + i * 0.2, duration: 0.3 }}
-                  className="text-[18px] text-[hsl(240,4%,55%)]"
+                  className="text-[22px] text-[hsl(240,4%,55%)]"
                 >
                   {p.label}
                 </motion.span>
