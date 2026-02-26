@@ -41,9 +41,8 @@ export default function PiliersSlide() {
           className="text-[72px] font-black mb-4"
         >
           Les 3{" "}
-          <span className="relative inline-block">
+          <span className="paf-marker">
             piliers
-            <span className="absolute bottom-2 left-0 w-full h-[8px] bg-[hsl(51,100%,50%)]" />
           </span>{" "}
           du SEO
         </motion.h2>

@@ -60,12 +60,20 @@
 }
 
 @layer utilities {
-  .paf-underline {
+  .paf-marker {
     @apply relative inline-block;
   }
-  .paf-underline::after {
+  .paf-marker::after {
     content: '';
-    @apply absolute bottom-0 left-0 w-full h-[6px] bg-paf-jaune -mb-1;
+    position: absolute;
+    bottom: 5%;
+    left: -4px;
+    right: -4px;
+    height: 40%;
+    background: hsl(51, 100%, 50%);
+    border-radius: 4px;
+    z-index: -1;
+    transform: rotate(-1deg);
   }
 }
 

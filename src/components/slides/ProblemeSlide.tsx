@@ -24,9 +24,8 @@ export default function ProblemeSlide() {
             className="text-[64px] font-black mb-10"
           >
             Le{" "}
-            <span className="relative inline-block">
+            <span className="paf-marker">
               problème
-              <span className="absolute bottom-2 left-0 w-full h-[8px] bg-[hsl(51,100%,50%)]" />
             </span>{" "}
             central
           </motion.h2>

@@ -16,9 +16,8 @@ export default function DiagnosticSlide() {
           animate={{ opacity: 1, y: 0 }}
           className="text-[72px] font-black mb-14 text-center"
         >
-          <span className="relative inline-block">
+          <span className="paf-marker">
             Diagnostic
-            <span className="absolute bottom-2 left-0 w-full h-[8px] bg-[hsl(51,100%,50%)]" />
           </span>{" "}
           sémantique
         </motion.h2>
