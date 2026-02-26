@@ -24,7 +24,7 @@ export default function Slide2dSlide() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.5, duration: 0.5 }}
-          className="text-[26px] text-[hsl(240,4%,65%)] text-center max-w-[700px] leading-relaxed mb-12"
+          className="text-[30px] text-[hsl(240,4%,75%)] text-center max-w-[800px] leading-relaxed mb-14"
         >
           Rédiger les bonnes pages, au bon format,
           pour répondre à ce que cherchent vos clients.
@@ -34,7 +34,7 @@ export default function Slide2dSlide() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.9, duration: 0.4 }}
-          className="px-6 py-3 rounded-full text-[22px] font-semibold"
+          className="px-8 py-4 rounded-full text-[26px] font-bold"
           style={{ background: "hsl(38,92%,50%)", color: "hsl(0,0%,4%)" }}
         >
           ⚠️ Problème majeur

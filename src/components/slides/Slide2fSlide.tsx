@@ -36,7 +36,7 @@ export default function Slide2fSlide() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1.6, duration: 0.5 }}
-            className="text-[26px] text-[hsl(220,9%,46%)] max-w-[600px] leading-relaxed"
+            className="text-[30px] text-[hsl(220,9%,46%)] max-w-[700px] leading-relaxed"
           >
             Le site a besoin d'être optimisé sur tous les piliers.
             Mais la clé, c'est le CRO : transformer vos visiteurs en leads.
