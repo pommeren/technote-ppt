@@ -28,7 +28,8 @@ const rows: Row[] = [
   { label: "", amount: "", type: "spacer" },
   { label: "Netlinking", amount: "400€/mois", detail: "Achat de liens sur sites sectoriels BTP et blogs thématiques. Budget déposé sur carte virtuelle Wise, achats et factures au nom de la société." },
   { label: "Temps homme 25%", amount: "100€/mois", detail: "Rédaction et optimisation des articles netlinking" },
-  { label: "TOTAL MENSUEL (×12 mois)", amount: "6 000€/an", type: "subtotal" },
+  { label: "TOTAL MENSUEL", amount: "500€/mois", type: "subtotal" },
+  { label: "TOTAL ANNUEL (×12 mois)", amount: "6 000€/an", type: "subtotal" },
   { label: "", amount: "", type: "spacer" },
   { label: "TOTAL ANNÉE 1", amount: "16 529€", type: "total-yellow" },
 ];
