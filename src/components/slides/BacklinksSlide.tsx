@@ -11,7 +11,7 @@ const data = [
 export default function BacklinksSlide() {
   return (
     <SlideLayout bg="noir">
-      <div className="flex h-full px-32 py-16">
+      <div className="flex h-full px-24 py-10">
         {/* Table */}
         <div className="flex-1 flex flex-col justify-center pr-10">
           <motion.h2
@@ -23,7 +23,7 @@ export default function BacklinksSlide() {
           </motion.h2>
 
           <div className="bg-[hsl(0,0%,9%)] rounded-[16px] border border-[hsl(0,0%,16%)] overflow-hidden">
-            <div className="grid grid-cols-5 text-[18px] font-bold text-[hsl(240,4%,65%)] px-5 py-3 border-b border-[hsl(0,0%,16%)]">
+            <div className="grid grid-cols-5 text-[22px] font-bold text-[hsl(240,4%,65%)] px-7 py-4 border-b border-[hsl(0,0%,16%)]">
               <span></span>{data.map((d) => <span key={d.name} className="text-right">{d.name}</span>)}
             </div>
             {[
@@ -38,9 +38,9 @@ export default function BacklinksSlide() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.2 + i * 0.1 }}
-              className="grid grid-cols-5 text-[22px] px-5 py-3 border-b border-[hsl(0,0%,12%)] last:border-0">
+              className="grid grid-cols-5 text-[28px] px-7 py-5 border-b border-[hsl(0,0%,12%)] last:border-0">
 
-                <span className="text-[hsl(240,4%,65%)] text-[18px]">{row.label}</span>
+                <span className="text-[hsl(240,4%,65%)] text-[24px]">{row.label}</span>
                 {data.map((d) =>
               <span key={d.name} className="text-right font-medium">{(d as any)[row.key]}</span>
               )}
@@ -51,14 +51,14 @@ export default function BacklinksSlide() {
 
         {/* Bars + text */}
         <div className="w-[550px] flex flex-col justify-center pl-10">
-          <div className="space-y-5 mb-12">
+          <div className="space-y-6 mb-12">
             {data.map((d, i) =>
             <div key={d.name}>
-                <div className="flex justify-between text-[20px] mb-1">
+                <div className="flex justify-between text-[24px] mb-2">
                   <span className="font-bold">{d.name}</span>
                   <span className="text-[hsl(240,4%,65%)]">{d.total}</span>
                 </div>
-                <div className="h-[28px] bg-[hsl(0,0%,9%)] rounded-full overflow-hidden">
+                <div className="h-[36px] bg-[hsl(0,0%,9%)] rounded-full overflow-hidden">
                   <motion.div
                   initial={{ width: 0 }}
                   animate={{ width: `${d.pct}%` }}
