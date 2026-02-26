@@ -24,7 +24,7 @@ export default function Slide2cSlide() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.5, duration: 0.5 }}
-          className="text-[26px] text-[hsl(240,4%,65%)] text-center max-w-[700px] leading-relaxed mb-12"
+          className="text-[30px] text-[hsl(240,4%,75%)] text-center max-w-[800px] leading-relaxed mb-14"
         >
           Donner à Google la possibilité d'accéder à vos pages,
           de les comprendre et de les indexer.
@@ -33,7 +33,7 @@ export default function Slide2cSlide() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.9, duration: 0.4 }}
-          className="px-6 py-3 rounded-full text-[22px] font-semibold"
+          className="px-8 py-4 rounded-full text-[26px] font-bold"
           style={{ background: "hsl(142,71%,45%)", color: "white" }}
         >
           ✅ OK après la refonte
