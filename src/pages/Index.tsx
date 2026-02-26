@@ -19,6 +19,13 @@ import BacklinksSlide from "@/components/slides/BacklinksSlide";
 import SourcesSlide from "@/components/slides/SourcesSlide";
 import StrategieSlide from "@/components/slides/StrategieSlide";
 import PlanActionSlide from "@/components/slides/PlanActionSlide";
+import TransitionSolutionSlide from "@/components/slides/TransitionSolutionSlide";
+import HomepageSlide from "@/components/slides/HomepageSlide";
+import PagesProduitsSlide from "@/components/slides/PagesProduitsSlide";
+import SimulateurSlide from "@/components/slides/SimulateurSlide";
+import PagesVillesSlide from "@/components/slides/PagesVillesSlide";
+import BlogResteSlide from "@/components/slides/BlogResteSlide";
+import RecapBudgetSlide from "@/components/slides/RecapBudgetSlide";
 import ClosingSlide from "@/components/slides/ClosingSlide";
 
 const slides = [
@@ -42,6 +49,13 @@ const slides = [
   <SourcesSlide />,
   <StrategieSlide />,
   <PlanActionSlide />,
+  <TransitionSolutionSlide />,
+  <HomepageSlide />,
+  <PagesProduitsSlide />,
+  <SimulateurSlide />,
+  <PagesVillesSlide />,
+  <BlogResteSlide />,
+  <RecapBudgetSlide />,
   <ClosingSlide />,
 ];
 
