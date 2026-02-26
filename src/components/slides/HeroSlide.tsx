@@ -21,13 +21,14 @@ export default function HeroSlide() {
         >
           Covalba : dépasser vos
           <br />
-          <span className="relative inline-block">
+          <span className="paf-marker">
             concurrents
             <motion.span
               initial={{ scaleX: 0 }}
               animate={{ scaleX: 1 }}
               transition={{ duration: 0.6, delay: 0.5 }}
-              className="absolute bottom-2 left-0 w-full h-[10px] bg-[hsl(51,100%,50%)] origin-left"
+              className="absolute bottom-[5%] -left-1 -right-1 h-[40%] bg-[hsl(51,100%,50%)] origin-left rounded-[4px] -z-10"
+              style={{ transform: "rotate(-1deg)" }}
             />
           </span>{" "}
           sur Google

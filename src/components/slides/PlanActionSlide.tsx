@@ -61,9 +61,8 @@ export default function PlanActionSlide() {
           className="text-[72px] font-black mb-10 text-center"
         >
           Plan d'{" "}
-          <span className="relative inline-block">
+          <span className="paf-marker">
             action
-            <span className="absolute bottom-2 left-0 w-full h-[8px] bg-[hsl(51,100%,50%)]" />
           </span>
         </motion.h2>
 
@@ -111,9 +110,8 @@ export default function PlanActionSlide() {
             ))}
             {tabs[active].highlight && (
               <p className="mt-6 text-[24px] font-black">
-                <span className="relative inline-block">
+                <span className="paf-marker">
                   {tabs[active].highlight}
-                  <span className="absolute bottom-0 left-0 w-full h-[5px] bg-[hsl(51,100%,50%)]" />
                 </span>
               </p>
             )}
