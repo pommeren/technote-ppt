@@ -46,17 +46,7 @@ export default function SimulateurSlide() {
           transition={{ delay: 0.25 }}
           className="text-[72px] font-black leading-[1.1] mb-8"
         >
-          Le{" "}
-          <span className="paf-marker paf-marker-light">
-            lead form majeur
-            <motion.span
-              initial={{ scaleX: 0 }}
-              animate={{ scaleX: 1 }}
-              transition={{ duration: 0.6, delay: 0.6 }}
-              className="paf-marker-animated"
-            />
-          </span>{" "}
-          du site.
+          Le <span className="paf-accent">lead form majeur</span> du site.
         </motion.h2>
 
         <motion.p

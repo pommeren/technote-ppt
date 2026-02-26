@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import SlideLayout from "../SlideLayout";
+import pafLogo from "@/assets/paf-logo-black.png";
 
 const cards = [
   {
@@ -30,17 +31,7 @@ export default function BlogResteSlide() {
           transition={{ delay: 0.15 }}
           className="text-[72px] font-black leading-[1.1] mb-12"
         >
-          Le{" "}
-          <span className="paf-marker paf-marker-light">
-            reste
-            <motion.span
-              initial={{ scaleX: 0 }}
-              animate={{ scaleX: 1 }}
-              transition={{ duration: 0.6, delay: 0.5 }}
-              className="paf-marker-animated"
-            />
-          </span>{" "}
-          du site
+          Le <span className="paf-accent">reste</span> du site
         </motion.h2>
 
         <div className="flex gap-8 w-full max-w-[1100px]">
@@ -59,6 +50,16 @@ export default function BlogResteSlide() {
             </motion.div>
           ))}
         </div>
+
+        {/* PAF Logo watermark */}
+        <motion.img
+          src={pafLogo}
+          alt="PAF Studio"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 0.06 }}
+          transition={{ delay: 1 }}
+          className="absolute bottom-12 right-16 w-[200px] invert"
+        />
       </div>
     </SlideLayout>
   );

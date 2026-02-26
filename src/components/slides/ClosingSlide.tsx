@@ -1,36 +1,27 @@
 import { motion } from "framer-motion";
 import SlideLayout from "../SlideLayout";
+import pafLogo from "@/assets/paf-logo-black.png";
 
 export default function ClosingSlide() {
   return (
     <SlideLayout bg="noir">
-      <div className="flex flex-col items-center justify-center h-full px-40">
+      <div className="flex flex-col items-center justify-center h-full px-40 relative">
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          className="text-[90px] font-black mb-20"
+          className="text-[90px] font-black mb-24"
         >
-          Des{" "}
-          <span className="paf-marker paf-marker-light">
-            questions
-            <motion.span
-              initial={{ scaleX: 0 }}
-              animate={{ scaleX: 1 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-              className="paf-marker-animated"
-            />
-          </span>{" "}
-          ?
+          Des <span className="paf-accent">questions</span> ?
         </motion.h2>
 
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ delay: 1 }}
+          transition={{ delay: 0.8 }}
           className="flex flex-col items-center"
         >
-          <p className="text-[hsl(var(--paf-jaune))] font-black text-[32px]">PAF Studio</p>
-          <p className="text-[hsl(var(--paf-gris))] text-[20px] mt-3">paf-studio.fr</p>
+          <img src={pafLogo} alt="PAF Studio" className="w-[180px] invert mb-4" />
+          <p className="text-[hsl(var(--paf-gris))] text-[20px]">paf-studio.fr</p>
         </motion.div>
       </div>
     </SlideLayout>
