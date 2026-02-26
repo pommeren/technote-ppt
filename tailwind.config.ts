@@ -57,6 +57,17 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        "paf-noir": "hsl(var(--paf-noir))",
+        "paf-blanc": "hsl(var(--paf-blanc))",
+        "paf-jaune": "hsl(var(--paf-jaune))",
+        "paf-gris-clair": "hsl(var(--paf-gris-clair))",
+        "paf-gris": "hsl(var(--paf-gris))",
+        "paf-card-dark": "hsl(var(--paf-card-dark))",
+        "paf-card-border-dark": "hsl(var(--paf-card-border-dark))",
+        "paf-success": "hsl(var(--paf-success))",
+        "paf-warning": "hsl(var(--paf-warning))",
+        "paf-danger": "hsl(var(--paf-danger))",
+        "paf-callout": "hsl(var(--paf-callout))",
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -65,25 +76,27 @@ export default {
       },
       keyframes: {
         "accordion-down": {
-          from: {
-            height: "0",
-          },
-          to: {
-            height: "var(--radix-accordion-content-height)",
-          },
+          from: { height: "0" },
+          to: { height: "var(--radix-accordion-content-height)" },
         },
         "accordion-up": {
-          from: {
-            height: "var(--radix-accordion-content-height)",
-          },
-          to: {
-            height: "0",
-          },
+          from: { height: "var(--radix-accordion-content-height)" },
+          to: { height: "0" },
+        },
+        bounce: {
+          "0%, 100%": { transform: "translateY(0)" },
+          "50%": { transform: "translateY(-12px)" },
+        },
+        "pulse-soft": {
+          "0%, 100%": { opacity: "1" },
+          "50%": { opacity: "0.7" },
         },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        bounce: "bounce 2s ease-in-out infinite",
+        "pulse-soft": "pulse-soft 2s ease-in-out infinite",
       },
     },
   },
