@@ -1,45 +1,44 @@
-import Navigation from "@/components/Navigation";
-import HeroSection from "@/components/sections/HeroSection";
-import ObjectifSection from "@/components/sections/ObjectifSection";
-import PiliersSeoSection from "@/components/sections/PiliersSeoSection";
-import BonusGeoSection from "@/components/sections/BonusGeoSection";
-import TransitionSemantiqueSection from "@/components/sections/TransitionSemantiqueSection";
-import VolumesB2BSection from "@/components/sections/VolumesB2BSection";
-import ProblemeCentralSection from "@/components/sections/ProblemeCentralSection";
-import ZoomToitureSection from "@/components/sections/ZoomToitureSection";
-import ZoomVillesSection from "@/components/sections/ZoomVillesSection";
-import PrixCeeSection from "@/components/sections/PrixCeeSection";
-import DiagnosticSemantiqueSection from "@/components/sections/DiagnosticSemantiqueSection";
-import TransitionAutoriteSection from "@/components/sections/TransitionAutoriteSection";
-import ComparatifBacklinksSection from "@/components/sections/ComparatifBacklinksSection";
-import SourcesLiensSection from "@/components/sections/SourcesLiensSection";
-import StrategieAutoriteSection from "@/components/sections/StrategieAutoriteSection";
-import PlanActionSection from "@/components/sections/PlanActionSection";
-import ClosingSection from "@/components/sections/ClosingSection";
+import SlideShell from "@/components/SlideShell";
+import HeroSlide from "@/components/slides/HeroSlide";
+import ObjectifSlide from "@/components/slides/ObjectifSlide";
+import PiliersSlide from "@/components/slides/PiliersSlide";
+import BonusGeoSlide from "@/components/slides/BonusGeoSlide";
+import TransitionSemantiqueSlide from "@/components/slides/TransitionSemantiqueSlide";
+import VolumesSlide from "@/components/slides/VolumesSlide";
+import ProblemeSlide from "@/components/slides/ProblemeSlide";
+import ZoomToitureSlide from "@/components/slides/ZoomToitureSlide";
+import ZoomVillesSlide from "@/components/slides/ZoomVillesSlide";
+import PrixCeeSlide from "@/components/slides/PrixCeeSlide";
+import DiagnosticSlide from "@/components/slides/DiagnosticSlide";
+import TransitionAutoriteSlide from "@/components/slides/TransitionAutoriteSlide";
+import BacklinksSlide from "@/components/slides/BacklinksSlide";
+import SourcesSlide from "@/components/slides/SourcesSlide";
+import StrategieSlide from "@/components/slides/StrategieSlide";
+import PlanActionSlide from "@/components/slides/PlanActionSlide";
+import ClosingSlide from "@/components/slides/ClosingSlide";
+
+const slides = [
+  <HeroSlide />,
+  <ObjectifSlide />,
+  <PiliersSlide />,
+  <BonusGeoSlide />,
+  <TransitionSemantiqueSlide />,
+  <VolumesSlide />,
+  <ProblemeSlide />,
+  <ZoomToitureSlide />,
+  <ZoomVillesSlide />,
+  <PrixCeeSlide />,
+  <DiagnosticSlide />,
+  <TransitionAutoriteSlide />,
+  <BacklinksSlide />,
+  <SourcesSlide />,
+  <StrategieSlide />,
+  <PlanActionSlide />,
+  <ClosingSlide />,
+];
 
 const Index = () => {
-  return (
-    <div className="min-h-screen">
-      <Navigation />
-      <HeroSection />
-      <ObjectifSection />
-      <PiliersSeoSection />
-      <BonusGeoSection />
-      <TransitionSemantiqueSection />
-      <VolumesB2BSection />
-      <ProblemeCentralSection />
-      <ZoomToitureSection />
-      <ZoomVillesSection />
-      <PrixCeeSection />
-      <DiagnosticSemantiqueSection />
-      <TransitionAutoriteSection />
-      <ComparatifBacklinksSection />
-      <SourcesLiensSection />
-      <StrategieAutoriteSection />
-      <PlanActionSection />
-      <ClosingSection />
-    </div>
-  );
+  return <SlideShell slides={slides} />;
 };
 
 export default Index;
