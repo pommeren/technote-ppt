@@ -69,13 +69,41 @@
     content: '';
     position: absolute;
     bottom: 0;
-    left: -8px;
-    right: -8px;
-    height: 50%;
+    left: -12px;
+    right: -12px;
+    height: 55%;
     background: hsl(51, 100%, 50%);
     border-radius: 6px;
     z-index: -1;
     transform: rotate(-1.5deg);
+  }
+  /* Dark bg: marker text must be black */
+  .paf-marker-dark {
+    color: hsl(0, 0%, 4%);
+  }
+  /* Light bg: keep text color as-is */
+  .paf-marker-light {
+    color: hsl(0, 0%, 4%);
+  }
+  /* Animated marker variant */
+  .paf-marker-animated {
+    position: absolute;
+    bottom: 0;
+    left: -12px;
+    right: -12px;
+    height: 55%;
+    background: hsl(51, 100%, 50%);
+    border-radius: 6px;
+    z-index: -1;
+    transform: rotate(-1.5deg);
+    transform-origin: left center;
+  }
+  .paf-marker-animated + *,
+  .paf-marker:has(.paf-marker-animated)::after {
+    display: none;
+  }
+  .paf-marker:has(.paf-marker-animated)::after {
+    content: none;
   }
 }
 
