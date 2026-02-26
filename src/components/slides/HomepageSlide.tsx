@@ -23,16 +23,7 @@ export default function HomepageSlide() {
           transition={{ delay: 0.15 }}
           className="text-[72px] font-black leading-[1.1] mb-8"
         >
-          La{" "}
-          <span className="paf-marker paf-marker-light">
-            homepage
-            <motion.span
-              initial={{ scaleX: 0 }}
-              animate={{ scaleX: 1 }}
-              transition={{ duration: 0.6, delay: 0.5 }}
-              className="paf-marker-animated"
-            />
-          </span>
+          La <span className="paf-accent">homepage</span>
         </motion.h2>
 
         <motion.p
