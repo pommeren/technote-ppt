@@ -100,6 +100,7 @@
   .paf-accent {
     font-family: 'Playfair Display', serif;
     font-style: italic;
+    font-weight: 400;
     color: hsl(51, 100%, 50%);
   }
 }

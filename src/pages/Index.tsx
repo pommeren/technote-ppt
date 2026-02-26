@@ -3,6 +3,9 @@ import HeroSlide from "@/components/slides/HeroSlide";
 import Slide2aSlide from "@/components/slides/Slide2aSlide";
 import Slide2bSlide from "@/components/slides/Slide2bSlide";
 import Slide2cSlide from "@/components/slides/Slide2cSlide";
+import Slide2dSlide from "@/components/slides/Slide2dSlide";
+import Slide2eSlide from "@/components/slides/Slide2eSlide";
+import Slide2fSlide from "@/components/slides/Slide2fSlide";
 import BonusGeoSlide from "@/components/slides/BonusGeoSlide";
 import TransitionSemantiqueSlide from "@/components/slides/TransitionSemantiqueSlide";
 import VolumesSlide from "@/components/slides/VolumesSlide";
@@ -23,6 +26,9 @@ const slides = [
   <Slide2aSlide />,
   <Slide2bSlide />,
   <Slide2cSlide />,
+  <Slide2dSlide />,
+  <Slide2eSlide />,
+  <Slide2fSlide />,
   <BonusGeoSlide />,
   <TransitionSemantiqueSlide />,
   <VolumesSlide />,
