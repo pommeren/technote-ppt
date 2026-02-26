@@ -31,22 +31,22 @@ export default function PrixCeeSlide() {
             initial={{ scale: 0.8, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ delay: 0.2 }}
-            className="inline-block w-fit bg-[#22C55E] text-white text-[18px] font-black px-5 py-2 rounded-full mb-8"
+            className="inline-block w-fit bg-[#22C55E] text-white text-[22px] font-black px-5 py-2 rounded-full mb-8"
           >
             FEATURED SNIPPET ✨
           </motion.span>
 
-          <div className="text-[22px] space-y-2 mb-8">
+          <div className="text-[26px] space-y-2 mb-8">
             <p className="font-bold">"cool roof prix" — 170/mois — <span className="text-[#22C55E]">Position 1</span></p>
             <p className="font-bold">"peinture cool roof prix m2" — 170/mois — <span className="text-[#22C55E]">Position 1</span></p>
           </div>
 
-          <p className="text-[hsl(220,9%,46%)] text-[20px] mb-6 leading-relaxed">
+          <p className="text-[hsl(220,9%,46%)] text-[24px] mb-6 leading-relaxed">
             Covalba détient le Featured Snippet sur les requêtes prix. C'est exceptionnel.<br />
             <strong className="text-[hsl(0,0%,10%)]">MAIS</strong> la page qui ranke est toujours le même article blog.
           </p>
 
-          <div className="space-y-2 text-[20px]">
+          <div className="space-y-2 text-[24px]">
             <p className="text-[#FF3366]">✗ Pas un article de 2 000 mots</p>
             <p className="font-medium">✓ Un simulateur / estimateur</p>
             <p className="font-medium">✓ Un formulaire de devis rapide</p>
@@ -63,23 +63,23 @@ export default function PrixCeeSlide() {
         >
           <h3 className="text-[36px] font-black mb-6">CEE & financement</h3>
           <div className="border-2 border-[hsl(220,14%,91%)] rounded-[16px] overflow-hidden mb-8">
-            <div className="grid grid-cols-3 bg-[hsl(0,0%,96%)] text-[16px] font-bold text-[hsl(220,9%,46%)] px-6 py-3">
+            <div className="grid grid-cols-3 bg-[hsl(0,0%,96%)] text-[20px] font-bold text-[hsl(220,9%,46%)] px-6 py-3">
               <span>Mot-clé</span><span>Vol.</span><span>Position</span>
             </div>
             {ceeData.map((r) => (
-              <div key={r.kw} className="grid grid-cols-3 text-[20px] px-6 py-4 border-t border-[hsl(220,14%,91%)]">
+              <div key={r.kw} className="grid grid-cols-3 text-[24px] px-6 py-4 border-t border-[hsl(220,14%,91%)]">
                 <span className="font-medium">{r.kw}</span>
                 <span className="text-[hsl(220,9%,46%)]">{r.vol}</span>
                 <span className="flex items-center gap-2">
                   <span className="w-[12px] h-[12px] rounded-full" style={{ background: r.color }} />
-                  {r.pos} {r.note && <span className="text-[#FF3366] text-[14px] font-bold">{r.note}</span>}
+                  {r.pos} {r.note && <span className="text-[#FF3366] text-[18px] font-bold">{r.note}</span>}
                 </span>
               </div>
             ))}
           </div>
 
           <div className="bg-[hsl(48,100%,96%)] border-l-[6px] border-[hsl(51,100%,50%)] rounded-[16px] p-6">
-            <p className="text-[20px]">💡 Il manque un <strong>calculateur ROI</strong> : "Combien je paie, combien la CEE finance, quel est mon retour ?"</p>
+            <p className="text-[24px]">Il manque un <strong>calculateur ROI</strong> : "Combien je paie, combien la CEE finance, quel est mon retour ?"</p>
           </div>
         </motion.div>
       </div>

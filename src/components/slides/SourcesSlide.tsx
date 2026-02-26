@@ -49,7 +49,7 @@ export default function SourcesSlide() {
               transition={{ delay: 0.2 + i * 0.2 }}
               className={`bg-[hsl(0,0%,9%)] rounded-[20px] p-8 border-2 ${col.border}`}
             >
-              <span className={`text-[14px] font-black px-4 py-1.5 rounded-full inline-block ${col.badgeStyle}`}>
+              <span className={`text-[18px] font-black px-4 py-1.5 rounded-full inline-block ${col.badgeStyle}`}>
                 {col.badge}
               </span>
               <h3 className="text-[30px] font-black mt-5 mb-5">{col.title}</h3>
@@ -60,13 +60,13 @@ export default function SourcesSlide() {
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     transition={{ delay: 0.4 + i * 0.2 + j * 0.06 }}
-                    className="text-[20px] font-medium"
+                    className="text-[24px] font-medium"
                   >
                     • {s}
                   </motion.li>
                 ))}
               </ul>
-              <p className="text-[hsl(240,4%,65%)] text-[16px] mt-5">→ {col.note}</p>
+              <p className="text-[hsl(240,4%,65%)] text-[20px] mt-5">→ {col.note}</p>
             </motion.div>
           ))}
         </div>

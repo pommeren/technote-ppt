@@ -40,7 +40,7 @@ export default function HeroSlide() {
           transition={{ delay: 0.8 }}
           className="absolute bottom-16 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
         >
-          <span className="text-[hsl(51,100%,50%)] text-[16px] font-medium tracking-wider uppercase">→ Appuyez pour commencer</span>
+          <span className="text-[hsl(51,100%,50%)] text-[20px] font-medium tracking-wider uppercase">→ Appuyez pour commencer</span>
         </motion.div>
       </div>
     </SlideLayout>

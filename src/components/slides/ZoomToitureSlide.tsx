@@ -31,11 +31,11 @@ function DataTable({ title, data, delay }: { title: string; data: typeof tableTo
     >
       <h4 className="text-[28px] font-black mb-5">{title}</h4>
       <div className="border-2 border-[hsl(220,14%,91%)] rounded-[16px] overflow-hidden">
-        <div className="grid grid-cols-3 bg-[hsl(0,0%,96%)] text-[16px] font-bold text-[hsl(220,9%,46%)] px-6 py-3">
+        <div className="grid grid-cols-3 bg-[hsl(0,0%,96%)] text-[20px] font-bold text-[hsl(220,9%,46%)] px-6 py-3">
           <span>Mot-clé</span><span>Vol.</span><span>Position</span>
         </div>
         {data.map((r) => (
-          <div key={r.kw} className="grid grid-cols-3 text-[20px] px-6 py-4 border-t border-[hsl(220,14%,91%)]">
+          <div key={r.kw} className="grid grid-cols-3 text-[24px] px-6 py-4 border-t border-[hsl(220,14%,91%)]">
             <span className="font-medium">{r.kw}</span>
             <span className="text-[hsl(220,9%,46%)]">{r.vol}</span>
             <span className="flex items-center gap-2"><Dot color={r.color} /> {r.pos}</span>
@@ -80,7 +80,7 @@ export default function ZoomToitureSlide() {
           transition={{ delay: 0.8 }}
           className="mt-10 bg-[hsl(48,100%,96%)] border-l-[6px] border-[hsl(51,100%,50%)] rounded-[16px] p-7"
         >
-          <p className="text-[22px]">💡 Solution : créer <strong>10 landing pages CRO dédiées</strong> (5 types de toiture + 5 secteurs) avec formulaire de devis, cas clients et zone d'intervention.</p>
+          <p className="text-[26px]">Solution : créer <strong>10 landing pages CRO dédiées</strong> (5 types de toiture + 5 secteurs) avec formulaire de devis, cas clients et zone d'intervention.</p>
         </motion.div>
       </div>
     </SlideLayout>

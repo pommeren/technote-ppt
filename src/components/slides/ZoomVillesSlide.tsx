@@ -47,15 +47,15 @@ export default function ZoomVillesSlide() {
             transition={{ delay: 1.2 }}
             className="mt-auto bg-[hsl(0,0%,7%)] border-l-[6px] border-[hsl(51,100%,50%)] rounded-[16px] p-7"
           >
-            <p className="text-[20px] mb-2">🚨 <span className="text-[hsl(51,100%,50%)] font-bold">Strasbourg</span> ranke via "Cool roof La Réunion"</p>
-            <p className="text-[20px] mb-3">🚨 <span className="text-[hsl(51,100%,50%)] font-bold">Paris</span> ranke via un article sur les data centers</p>
-            <p className="text-[20px]">💡 Solution : <strong>13 landing pages CRO</strong> ville par ville</p>
+             <p className="text-[24px] mb-2"><span className="text-[hsl(51,100%,50%)] font-bold">Strasbourg</span> ranke via "Cool roof La Réunion"</p>
+             <p className="text-[24px] mb-3"><span className="text-[hsl(51,100%,50%)] font-bold">Paris</span> ranke via un article sur les data centers</p>
+             <p className="text-[24px]">Solution : <strong>13 landing pages CRO</strong> ville par ville</p>
           </motion.div>
         </div>
 
         {/* List */}
         <div className="w-[750px] bg-[hsl(0,0%,9%)] rounded-[20px] border border-[hsl(0,0%,16%)] overflow-hidden">
-          <div className="grid grid-cols-[1fr_100px_90px_100px_1fr] text-[15px] font-bold text-[hsl(240,4%,65%)] px-6 py-3 border-b border-[hsl(0,0%,16%)]">
+          <div className="grid grid-cols-[1fr_100px_90px_100px_1fr] text-[18px] font-bold text-[hsl(240,4%,65%)] px-6 py-3 border-b border-[hsl(0,0%,16%)]">
             <span>Ville</span><span>Vol.</span><span>KD</span><span>Position</span><span></span>
           </div>
           <div className="overflow-y-auto" style={{ maxHeight: 820 }}>
@@ -69,12 +69,12 @@ export default function ZoomVillesSlide() {
               >
                 <span className="flex items-center gap-3">
                   <span className="w-[12px] h-[12px] rounded-full shrink-0" style={{ background: v.color }} />
-                  <span className="text-[18px] font-bold">{v.ville}</span>
+                  <span className="text-[22px] font-bold">{v.ville}</span>
                 </span>
-                <span className="text-[16px] text-[hsl(240,4%,65%)]">{v.vol}</span>
-                <span className="text-[16px] text-[hsl(240,4%,65%)]">{v.kd}</span>
-                <span className="text-[18px] font-medium">{v.pos}</span>
-                <span className="text-[hsl(51,100%,50%)] text-[14px] font-bold">{v.aberration || v.note || ""}</span>
+                <span className="text-[20px] text-[hsl(240,4%,65%)]">{v.vol}</span>
+                <span className="text-[20px] text-[hsl(240,4%,65%)]">{v.kd}</span>
+                <span className="text-[22px] font-medium">{v.pos}</span>
+                <span className="text-[hsl(51,100%,50%)] text-[18px] font-bold">{v.aberration || v.note || ""}</span>
               </motion.div>
             ))}
           </div>
