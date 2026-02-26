@@ -61,9 +61,7 @@ export default function PlanActionSlide() {
           className="text-[72px] font-black mb-10 text-center"
         >
           Plan d'{" "}
-          <span className="paf-marker">
-            action
-          </span>
+          <span className="paf-accent">action</span>
         </motion.h2>
 
         {/* Tabs */}
@@ -110,7 +108,7 @@ export default function PlanActionSlide() {
             ))}
             {tabs[active].highlight && (
               <p className="mt-6 text-[24px] font-black">
-                <span className="paf-marker">
+                <span className="paf-accent">
                   {tabs[active].highlight}
                 </span>
               </p>
