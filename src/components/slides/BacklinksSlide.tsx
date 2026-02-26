@@ -78,9 +78,7 @@ export default function BacklinksSlide() {
             className="text-[hsl(240,4%,65%)] text-[22px] leading-relaxed"
           >
             CoolRoof France a un profil <strong className="text-white">6x supérieur</strong> en volume. Ce n'est pas un fossé, c'est un{" "}
-            <span className="paf-marker text-white font-black">
-              canyon
-            </span>.
+            <span className="paf-accent font-black">canyon</span>.
           </motion.p>
         </div>
       </div>

@@ -16,9 +16,7 @@ export default function DiagnosticSlide() {
           animate={{ opacity: 1, y: 0 }}
           className="text-[72px] font-black mb-14 text-center"
         >
-          <span className="paf-marker">
-            Diagnostic
-          </span>{" "}
+          <span className="paf-accent">Diagnostic</span>{" "}
           sémantique
         </motion.h2>
 

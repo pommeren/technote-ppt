@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { AlertCircle } from "lucide-react";
 import SlideLayout from "../SlideLayout";
 
 const pills = [
@@ -24,9 +25,7 @@ export default function ProblemeSlide() {
             className="text-[64px] font-black mb-10"
           >
             Le{" "}
-            <span className="paf-marker">
-              problème
-            </span>{" "}
+            <span className="paf-accent">problème</span>{" "}
             central
           </motion.h2>
 
@@ -36,8 +35,8 @@ export default function ProblemeSlide() {
             transition={{ delay: 0.2 }}
             className="bg-[hsl(0,0%,9%)] border-[3px] border-[#FF3366] rounded-[20px] p-8"
           >
-            <p className="text-[hsl(240,4%,65%)] text-[18px] mb-4 font-mono">
-              📄 covalba.fr/blog/avantages-et-inconvenients-peintures-reflectives-coolroof
+            <p className="text-[hsl(240,4%,65%)] text-[18px] mb-4 font-mono flex items-center gap-2">
+              <span className="text-[hsl(240,4%,65%)]">covalba.fr/blog/avantages-et-inconvenients-peintures-reflectives-coolroof</span>
             </p>
             <p className="text-[24px] font-bold">Un article de blog généraliste</p>
             <p className="text-[hsl(240,4%,65%)] text-[20px] mt-2">
@@ -60,7 +59,7 @@ export default function ProblemeSlide() {
             transition={{ delay: 1.8 }}
             className="mt-6 bg-[hsl(345,50%,8%)] border-l-[6px] border-[#FF3366] rounded-[16px] p-6"
           >
-            <p className="text-[22px] font-bold">🚨 Résultat : du trafic qui ne convertit pas.</p>
+            <p className="text-[22px] font-bold flex items-center gap-3"><AlertCircle size={28} className="text-[#FF3366] shrink-0" /> Résultat : du trafic qui ne convertit pas.</p>
           </motion.div>
         </div>
 

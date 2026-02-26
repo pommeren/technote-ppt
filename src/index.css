@@ -77,11 +77,6 @@
     z-index: -1;
     transform: rotate(-1.5deg);
   }
-  /* Dark bg: marker text must be black */
-  .paf-marker-dark {
-    color: hsl(0, 0%, 4%);
-  }
-  /* Light bg: keep text color as-is */
   .paf-marker-light {
     color: hsl(0, 0%, 4%);
   }
@@ -98,12 +93,14 @@
     transform: rotate(-1.5deg);
     transform-origin: left center;
   }
-  .paf-marker-animated + *,
-  .paf-marker:has(.paf-marker-animated)::after {
-    display: none;
-  }
   .paf-marker:has(.paf-marker-animated)::after {
     content: none;
+  }
+  /* Playfair accent for dark backgrounds */
+  .paf-accent {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: hsl(51, 100%, 50%);
   }
 }
 

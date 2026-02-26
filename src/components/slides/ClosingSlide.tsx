@@ -4,7 +4,7 @@ import SlideLayout from "../SlideLayout";
 const steps = [
   "Validation de la stratégie et des priorités",
   "Chiffrage de la prestation",
-  "Go 🚀",
+  "Go",
 ];
 
 export default function ClosingSlide() {
